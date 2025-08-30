@@ -1,0 +1,19 @@
+{
+  "sections": [
+    {
+      "id": "bleeding",
+      "title": "Bleeding",
+      "content": "Apply direct pressure to the wound using a clean cloth. Elevate the injured area if possible. Seek medical help immediately if bleeding is heavy or does not stop."
+    },
+    {
+      "id": "fracture",
+      "title": "Fractures",
+      "content": "Immobilize the injured limb using splints or improvised supports. Do not try to realign broken bones. Get professional medical care as soon as possible."
+    },
+    {
+      "id": "burns",
+      "title": "Burns",
+      "content": "Cool the burn under running water for at least 10 minutes. Remove any constricting clothing or jewelry. Cover with a sterile dressing and seek medical help for severe burns."
+    }
+  ]
+}

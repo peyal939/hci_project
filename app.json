@@ -1,7 +1,7 @@
-{
+﻿{
   "expo": {
-    "name": "CHT-Safety-App",
-    "slug": "CHT-Safety-App",
+    "name": "Nirapotta",
+    "slug": "Nirapotta",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -20,10 +20,16 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.peyal939.CHTSafetyApp"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "19faef1b-c0fe-4fee-9e56-9fb29224f140"
+      }
     }
   }
 }
